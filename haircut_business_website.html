@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CutByAidan</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #4b0000;
+      color: #f5e6d3;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background-color: #3a0000;
+    }
+    .logo {
+      height: 50px;
+    }
+    nav a {
+      color: #f5e6d3;
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    .hero {
+      height: 90vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    .hero h2 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+    .btn {
+      padding: 12px 24px;
+      background-color: #f5e6d3;
+      border: none;
+      color: #4b0000;
+      cursor: pointer;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+    .section {
+      padding: 60px 40px;
+      text-align: center;
+    }
+    .services {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background-color: #3a0000;
+      padding: 20px;
+      border-radius: 10px;
+      width: 250px;
+    }
+    footer {
+      background-color: #2a0000;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="aidan-logo.png" alt="CutByAidan Logo" class="logo">
+  <nav>
+    <a href="#">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <img src="aidan-logo.png" alt="Logo" style="width:300px; margin-bottom:20px;">
+  <h2>Great Haircuts for an Even Greater Price</h2>
+  <p>Clean • Fresh Fades & Tapers • Friendly & Flexible</p>
+  <button class="btn">DM on Instagram to Book</button>
+</section>
+
+<section id="services" class="section">
+  <h2>Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Fades</h3>
+      <p>Sharp, clean fades every time.</p>
+    </div>
+    <div class="card">
+      <h3>Tapers</h3>
+      <p>Smooth and consistent tapers.</p>
+    </div>
+    <div class="card">
+      <h3>Haircuts</h3>
+      <p>Quality cuts tailored to you.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <p>Book your appointment through Instagram</p>
+  <button class="btn">Go to Instagram</button>
+</section>
+
+<footer>
+  <p>© 2026 CutByAidan. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
